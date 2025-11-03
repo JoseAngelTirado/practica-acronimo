@@ -1,0 +1,108 @@
+/*Style reset from navegator*/
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color-principal-fondo: #cfe0c3;
+    --color-titulos: #013a63;
+    --color-texto: #cfe0c3;
+    --color-botones: #40798c;
+    --fuente-principal: "TASA Explorer", sans-serif;
+    --max-width-container: 1200px; /* ancho del contenido*/
+}
+.page-header{
+    font-family: car(--fuente-principal);
+    color: var(--color-titulos);
+    text-align: center;  
+    margin-bottom: 40px;
+}
+body{
+    font-family: var(--fuente-principal);
+    background-color: var(--color-principal-fondo) ;
+    color: var(--color-texto);
+    justify-content: center;
+    /*text-align: center;*/
+    justify-content: center;
+}
+/* Contenedor principal*/
+.container{
+    width: 100%;
+    max-width: var(--max-width-container);
+    margin: 0 auto; /*Centrar el contenedor*/
+    padding: 0 20px; /*Esto cre el margen lateral en dispositivos pequeños*/
+}
+
+/*Contenedor de tarjetas*/
+.card-container{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-bottom: 40px;
+}
+.card{
+    background-color: var(--color-botones);
+    margin: 20px; /* Margen exterior */
+    padding: 15px; /* Margen interior */
+    border: 2px solid; /* Borde opcional */
+    border-radius: 8px; /* Esquinas redondeadas */
+    justify-content: center;    
+    /* Flexbox*/
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    box-shadow: 0px 15px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+@media (hover: hover){
+    .card:hover{
+        transform: translateY(-8px);
+        box-shadow: 0px 20px 30px rgba(0,0,0,0.25);
+    }
+}
+/* Conetenedor para imagen*/
+.image-container{
+  width: 200px; /* Ancho fijo para consistencia */
+  height: 200px; /* Alto fijo para consistencia */
+  overflow: hidden;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* formato para la imagen*/
+.image-container img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cambiado a cover para llenar el contenedor */
+  object-position: center; /* Asegura que el centro de la imagen sea el foco */
+}
+
+h1{
+    font-size: 70px;
+}
+h2{
+    font-size: 1.5em;
+}
+/*Seleccionamos el parrfo del header*/
+.page-header p{
+    margin-top: 20px;
+}
+#subtitle{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+button{
+    padding: 12px 18px;
+    background-color: var(--color-titulos);
+    color: var(--color-texto);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--fuente-principal);
+    transition: background-color 0.3s;
+}
+
+
